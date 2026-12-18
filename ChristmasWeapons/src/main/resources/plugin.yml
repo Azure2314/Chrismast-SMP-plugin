@@ -1,0 +1,18 @@
+name: ChristmasWeapons
+version: 1.2.0
+main: com.azurree.christmasweapons.ChristmasWeapons
+api-version: '1.21'
+author: Azurree
+description: Christmas-themed PvP weapons with custom abilities and editable recipes.
+commands:
+  xmasweapons:
+    description: Christmas Weapons admin commands
+    usage: /xmasweapons <give|list|reload> [player] [weapon]
+    aliases: [xw]
+  editrecipe:
+    description: Open the Christmas weapon recipe editor (operators only)
+    usage: /editrecipe <weapon>
+permissions:
+  christmasweapons.admin:
+    description: Allows giving Christmas weapons and reloading the plugin
+    default: op

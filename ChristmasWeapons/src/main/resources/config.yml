@@ -1,0 +1,12 @@
+# Cooldowns are in seconds.
+cooldowns:
+  frostmourne: { ability1: 12, ability2: 35 }
+  emberfang: { ability1: 12, ability2: 30 }
+  hollybreaker: { ability1: 10, ability2: 28 }
+  starfall: { ability1: 8, ability2: 25 }
+  glacier_wrath: { ability1: 10, ability2: 30 }
+  noels_judgment: { ability1: 12, ability2: 35 }
+  silent_night: { ability1: 10, ability2: 35 }
+  evergreen: { ability1: 15, ability2: 40 }
+settings:
+  ability_messages: true
