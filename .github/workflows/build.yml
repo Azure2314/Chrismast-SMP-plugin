@@ -26,10 +26,10 @@ jobs:
           gradle-version: '8.10'
 
       - name: Compile plugin
-        run: gradle build --no-daemon
+        run: gradle -p ChristmasWeapons build --no-daemon
 
       - name: Save JAR
         uses: actions/upload-artifact@v4
         with:
           name: ChristmasWeapons-JAR
-          path: build/libs/*.jar
+          path: ChristmasWeapons/build/libs/*.jar
